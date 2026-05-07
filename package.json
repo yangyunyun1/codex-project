@@ -1,0 +1,20 @@
+{
+  "name": "codex-project",
+  "version": "0.1.0",
+  "description": "codex在线项目",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'Run dev command'",
+    "build": "echo 'Run build command'",
+    "test": "echo 'Run tests'",
+    "lint": "echo 'Run linter'"
+  },
+  "keywords": [
+    "codex",
+    "online"
+  ],
+  "author": "yangyunyun1",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
